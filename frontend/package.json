@@ -19,7 +19,7 @@
     "formik": "^2.4.6",
     "jwt-decode": "^4.0.0",
     "lucide-react": "^0.536.0",
-    "next": "15.5.2",
+    "next": "^15.5.9",
     "react": "19.1.1",
     "react-dom": "19.1.1",
     "react-pro-sidebar": "^1.1.0",
